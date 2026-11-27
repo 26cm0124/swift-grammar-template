@@ -9,7 +9,6 @@ https://github.com/NakasenJEC/swift-grammar-code/blob/main/reference/01_basics.m
 
 ## 1. 教材コードで読めたこと（3行）
 
-（月曜に教材コードの「読む」と書かれている部分を読んで分かったことを、自分の言葉で3行。例：「`let` は一度決めたら変えられない。`var` は変えられる。Java の `final` に近いが、Swift では `let` が基本」）
 type(of:)はpassingScore と targetAverage の形をprintする。
 sorted(by: >)は光順で並び替えることです。
 check()はかこの中に書いたのがあってるか確認する。
